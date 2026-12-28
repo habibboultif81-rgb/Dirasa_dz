@@ -1,1 +1,118 @@
-
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دراسة DZ</title>
+<style>
+:root{color-scheme:light;--bg:#eef0f8;--ink:#161b45;--board:#232c6b;--chalk:#f4f5fc;--line:#c7cbe3;--card:#fff;--go:#b4232f}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1130;--ink:#e8eaf8;--board:#1d245a;--line:#343b73;--card:#17292500;--go:#ff8a8f}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Tahoma,sans-serif}
+main{max-width:520px;margin:auto;padding:16px}
+h1{font-size:1.7rem;margin:0 0 12px}h2{font-size:1.25rem;margin:28px 0 8px}
+.board{background:var(--board);color:var(--chalk);border:8px solid #9a6b3f;border-radius:10px;padding:4px 14px}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed #ffffff40}.row:last-child{border:0}
+.row div{flex:1}.it{font-size:1.4rem;font-weight:800;direction:ltr;text-align:right}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px}
+.row button{background:var(--chalk);color:#161b45;border:0}
+.opts{display:grid;gap:8px;margin-top:8px}
+.ok{background:#1f7a4d;color:#fff}.no{background:#a3202b;color:#fff}
+[hidden]{display:none!important}a{color:inherit}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.tile{display:grid;justify-items:center;gap:8px;text-decoration:none;font-weight:700;text-align:center}
+.flag,.glass{width:96px;height:96px;border-radius:22px;border:1px solid var(--line)}
+.flag{background:linear-gradient(to right,#008c45 33.3%,#f4f5f0 33.3% 66.6%,#cd212a 66.6%)}
+.glass{background:var(--board);display:grid;place-items:center;font-size:52px}
+#msg{color:var(--go);font-weight:700;min-height:1.7em}
+</style>
+</head>
+<body>
+<main>
+<section id="home">
+<h1>دراسة DZ</h1>
+<div class="tiles">
+<a class="tile" href="#italia-1"><span class="flag"></span>قسم الإيطالية 1</a>
+<a class="tile" href="#bac"><span class="glass">⏳</span>الوقت المتبقي للبكالوريا</a>
+</div>
+</section>
+<section id="bac" hidden>
+<a href="#home">العودة إلى الواجهة</a>
+<h1>الوقت المتبقي لبكالوريا 2027</h1>
+<p id="left" style="font-size:1.8rem;font-weight:800;text-align:center"></p>
+<p>محسوب على موعد <b>تقديري</b>: الأحد 13 جوان 2027 على 08:30. تأكد منه عند إعلان وزارة التربية الرزنامة الرسمية.</p>
+</section>
+<section id="italia-1" hidden>
+<a href="#home">العودة إلى الواجهة</a>
+<h1>الدرس الأول: الحروف والتحيات بالإيطالية</h1>
+<h2>الحروف الإيطالية</h2>
+<p>اضغط على الحرف لتسمع اسمه.</p>
+<div id="abc" class="grid" dir="ltr"></div>
+<p>J K W X Y تظهر في الكلمات الأجنبية فقط.</p>
+<h2>قواعد النطق</h2>
+<ul>
+<li><bdi>ca, co, cu</bdi>: ك (casa). أما <bdi>ce, ci</bdi>: تش (ciao).</li>
+<li><bdi>ga, go, gu</bdi>: g كالجيم المصرية (gatto). أما <bdi>ge, gi</bdi>: دج (gelato).</li>
+<li><bdi>che, chi</bdi>: ك. و<bdi>ghe, ghi</bdi>: g كالجيم المصرية.</li>
+<li><bdi>gn</bdi>: ني مدغمة (bagno).</li>
+<li><bdi>gli</bdi>: لي مدغمة (famiglia).</li>
+<li><bdi>sce, sci</bdi>: ش (sciarpa).</li>
+<li>H لا يُنطق (hotel).</li>
+<li>الحرف المضاعف يُنطق مشددًا (nonna).</li>
+</ul>
+<h2>تمرين الحروف</h2>
+<div id="exL"></div>
+<h2>الأرقام</h2>
+<p>اضغط على الرقم لتسمعه.</p>
+<div id="nums" class="grid" dir="ltr"></div>
+<h2>تمرين الأرقام</h2>
+<div id="exN"></div>
+<h2>التحيات</h2>
+<div class="board" id="board"></div>
+<p id="msg"></p>
+<h2>اختبر نفسك</h2>
+<p id="q"></p>
+<div class="opts" id="opts"></div>
+<p id="res"></p>
+<button id="next" hidden>السؤال التالي</button>
+<h2>خطة الإيطالية للباكالوريا</h2>
+<ul>
+<li><b>جانفي:</b> <bdi>1. La famiglia (العائلة)</bdi><br>الملكية، imperfetto، passato prossimo أم imperfetto، أدوات الاستفهام والتعجب.</li>
+<li><b>جانفي:</b> <bdi>2. L’ambiente (البيئة)</bdi><br>الأمر المباشر، ظروف mente-، الضمائر غير المحددة، bisogna + المصدر.</li>
+<li><b>فيفري:</b> <bdi>3. La cucina italiana (المطبخ)</bdi><br>condizionale presente، volerci وmetterci، ci وne (وراجع futuro).</li>
+<li><b>مارس:</b> <bdi>4. La moda italiana (الموضة)</bdi><br>صفات وضمائر الإشارة، درجات الصفة.</li>
+<li><b>أفريل:</b> <bdi>5. I mezzi di diffusione (وسائل الإعلام)</bdi><br>ضمائر المفعول المباشر، تعابير meno.</li>
+<li><b>ماي:</b> <bdi>6. Lo sport (الرياضة)</bdi><br>ضمائر المفعول غير المباشر، ومع الأفعال المساعدة.</li>
+<li><b>ماي:</b> <bdi>7. La salute (الصحة)</bdi><br>الأمر مع الضمائر، جمع أعضاء الجسم الشاذ (a-).</li>
+</ul>
+<p>جوان: مراجعة ومواضيع بكالوريا سابقة.</p>
+<p><b>كل يوم (45 دقيقة):</b> 15 دقيقة للمفردات، و15 للقواعد، و15 للقراءة أو الكتابة.</p>
+</section>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+const mix=a=>a.sort(()=>Math.random()-.5);
+function btn(html,fn,box){const b=document.createElement('button');b.innerHTML=html;b.onclick=fn;box.append(b);return b}
+function say(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='it-IT';u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){$('msg').textContent='الصوت لا يعمل هنا. افتح الصفحة في Chrome.'}}
+const W=[["Ciao","تشاو","مرحبًا (بين الأصدقاء)"],["Buongiorno","بوونجورنو","صباح الخير"],["Buonasera","بووناسيرا","مساء الخير"],["Come stai?","كومي ستاي","كيف حالك؟"],["Sto bene, grazie","ستو بيني، غراتسييي","بخير، شكرًا"],["Mi chiamo ...","مي كيامو","اسمي ..."],["Arrivederci","أريفيديرتشي","إلى اللقاء"]];
+W.forEach(([it,ar,m])=>{const r=document.createElement('div');r.className='row';r.innerHTML=`<div><div class="it" lang="it">${it}</div>${m}<br><small>النطق: ${ar}</small></div>`;btn('🔊 اسمع',()=>say(it.replace('...','')),r);$('board').append(r)});
+const L='A a,B bi,C ci,D di,E e,F effe,G gi,H acca,I i,L elle,M emme,N enne,O o,P pi,Q cu,R erre,S esse,T ti,U u,V vu,Z zeta'.split(',').map(x=>x.split(' '));
+const N='0 zero,1 uno,2 due,3 tre,4 quattro,5 cinque,6 sei,7 sette,8 otto,9 nove,10 dieci,11 undici,12 dodici,13 tredici,14 quattordici,15 quindici,16 sedici,17 diciassette,18 diciotto,19 diciannove,20 venti,30 trenta,40 quaranta,50 cinquanta,60 sessanta,70 settanta,80 ottanta,90 novanta,100 cento'.split(',').map(x=>x.split(' '));
+L.forEach(([l,n])=>btn(`<b>${l}</b><br><small>${n}</small>`,()=>say(n),$('abc')));
+N.forEach(([d,w])=>btn(`<b>${d}</b><br><small>${w}</small>`,()=>say(w),$('nums')));
+function exercise(id,items,ask){const box=$(id),pick=()=>items[Math.random()*items.length|0];(function round(){const good=pick(),set=new Set([good]);while(set.size<3)set.add(pick());box.innerHTML=`<p>${ask(good)}</p><div class="opts"></div><p></p>`;const opts=box.children[1],res=box.children[2];mix([...set]).forEach(o=>{const b=btn(o[0],()=>{if(o===good){b.className='ok';res.textContent='صحيح!';setTimeout(round,900)}else{b.className='no';res.textContent='حاول مرة أخرى.'}},opts)})})()}
+exercise('exL',L,g=>`ما الحرف الذي اسمه <bdi><b>${g[1]}</b></bdi>؟`);
+exercise('exN',N,g=>`أين الرقم <bdi><b>${g[1]}</b></bdi>؟`);
+const Q=[["Buongiorno","صباح الخير",["إلى اللقاء","كيف حالك؟"]],["Arrivederci","إلى اللقاء",["مرحبًا","شكرًا"]],["Come stai?","كيف حالك؟",["ما اسمك؟","أين أنت؟"]],["Grazie","شكرًا",["عفوًا","نعم"]],["Buonasera","مساء الخير",["صباح الخير","تصبح على خير"]]];
+let i=0,score=0;
+function show(){const[it,good,bad]=Q[i];$('q').textContent=`ما معنى «${it}»؟`;$('res').textContent='';$('next').hidden=true;$('opts').innerHTML='';
+mix([good,...bad]).forEach(o=>{const b=btn(o,()=>{[...$('opts').children].forEach(c=>{c.disabled=true;if(c.textContent===good)c.className='ok'});if(o===good){score++;$('res').textContent='صحيح، Bravo!'}else{b.className='no';$('res').textContent='إجابة خاطئة، الصحيحة باللون الأخضر.'}$('next').hidden=false;$('next').textContent=i<Q.length-1?'السؤال التالي':'اعرض النتيجة'},$('opts'))})}
+$('next').onclick=()=>{if(++i<Q.length)return show();if(i===Q.length){$('q').textContent=`حصلت على ${score} من ${Q.length}`;$('opts').innerHTML='';$('res').textContent='';$('next').textContent='أعد المحاولة';return}i=0;score=0;show()};
+show();
+function route(){const h=location.hash.slice(1),v=['italia-1','bac'].includes(h)?h:'home';['home','italia-1','bac'].forEach(id=>$(id).hidden=id!==v);scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+function tick(){const m=Math.max(0,Math.floor((Date.parse('2027-06-13T08:30:00+01:00')-Date.now())/60000));$('left').textContent=`${Math.floor(m/1440)} يوم، ${Math.floor(m/60)%24} ساعة، ${m%60} دقيقة`}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>

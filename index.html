@@ -116,3 +116,391 @@ tick();setInterval(tick,1000);
 </script>
 </body>
 </html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دراسة DZ</title>
+<meta name="claude:search" content="درس إيطالية للمبتدئين بشرح بالعربية الفصحى: التحيات على سبورة، زر لسماع النطق وكويز قصير. A beginner Italian greetings lesson with audio and a quiz.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef0f8;--ink:#161b45;--board:#232c6b;--chalk:#f4f5fc;--line:#c7cbe3;--card:#fff;--go:#b4232f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1130;--ink:#e8eaf8;--board:#1d245a;--line:#343b73;--card:#17292500;--go:#ff8a8f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1130;--ink:#e8eaf8;--board:#1d245a;--line:#343b73;--card:#17292500;--go:#ff8a8f}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Tajawal,Tahoma,sans-serif}
+main{max-width:520px;margin:auto;padding:16px}
+h1{font-size:1.7rem;margin:0 0 12px}h2{font-size:1.25rem;margin:28px 0 8px}
+.board{background:var(--board);color:var(--chalk);border:8px solid #9a6b3f;border-radius:10px;padding:4px 14px}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed #ffffff40}.row:last-child{border:0}
+.row div{flex:1}.it{font-size:1.4rem;font-weight:800;direction:ltr;text-align:right}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px}
+.row button{background:var(--chalk);color:#161b45;border:0}
+.opts{display:grid;gap:8px;margin-top:8px}
+.ok{background:#1f7a4d;color:#fff}.no{background:#a3202b;color:#fff}
+[hidden]{display:none!important}a{color:inherit}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.tile{display:grid;justify-items:center;gap:8px;text-decoration:none;font-weight:700;text-align:center}
+.flag{width:96px;height:96px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(to right,#008c45 33.3%,#f4f5f0 33.3% 66.6%,#cd212a 66.6%)}
+#msg{color:var(--go);font-weight:700;min-height:1.7em}
+.hero{background:linear-gradient(135deg,#232c6b,#4a58c9);color:#fff;border-radius:20px;padding:24px;text-align:center;margin-bottom:20px}.hero h1{margin:0;font-size:2.2rem}.hero p{margin:0}
+.tiles{gap:14px}.tile{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px 8px;box-shadow:0 4px 14px #161b4518;align-content:start}.tile:active{transform:scale(.97)}
+.ic{width:72px;height:72px;border-radius:20px;display:grid;place-items:center;font-size:36px}.c0{background:#dfe4ff}.c1{background:#dcf3e6}.c2{background:#ffe9d2}.c3{background:#fde0e6}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:8px 0}.card h2{margin:0}
+.back{display:inline-block;text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:4px 16px;margin-bottom:12px}
+:root{--panel:#fff}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--panel:#171b42}}
+#abc,#nums,.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.voc{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:14px;overflow:hidden}.voc button{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 6px;font-size:.95rem}.voc button:nth-child(odd){border-right:2px solid var(--line)}
+.ex div{border-bottom:1px solid var(--line);padding:4px 0;text-align:left}.ex div:last-child{border:0}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:12px}.tabs button{padding:8px 2px;font-size:.85rem}.tabs .on{background:#4a58c9;color:#fff}#plan input:not([type=checkbox]),#plan textarea,#plan select{font:inherit;box-sizing:border-box;border:1px solid var(--line);border-radius:8px;padding:8px;margin:4px 0;background:var(--panel);color:var(--ink)}#tn,#note{width:100%}#plan progress{width:100%;accent-color:#4a58c9}#clock{font-size:4rem;font-weight:800;margin:8px 0}.task{display:flex;gap:10px;align-items:center}.task span{flex:1}
+.yr{display:block;text-align:center;text-decoration:none;font-weight:700}
+.hero{background:#161b45;border-bottom:3px solid #c9a44c;border-radius:12px;text-align:right;padding:20px}.hero h1{font-size:1.8rem}
+.tiles{gap:10px}.tile{border-radius:12px;box-shadow:none;padding:16px 8px;font-size:.95rem}
+.ic{width:52px;height:52px;border-radius:10px;background:#232c6b;color:#fff;font-size:1.1rem;font-weight:800;border:0}
+.ic svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.it-flag{width:34px;height:23px;border-radius:3px;background:linear-gradient(to right,#008c45 33.3%,#f4f5f0 33.3% 66.6%,#cd212a 66.6%)}
+.tile{box-shadow:0 4px 12px #0003}.it-flag{box-shadow:0 0 0 1px #0004}
+</style>
+</head>
+<body>
+<main>
+<section id="home">
+<header class="hero"><h1>دراسة DZ</h1><p>تعلّم، تمرّن، وانجح </p></header>
+<div class="tiles">
+<a class="tile" href="#italia-1"><span class="flag"></span>قسم الإيطالية 1</a>
+<a class="tile" href="#plan"><span class="ic c1"></span>خطتي للبكالوريا</a>
+<a class="tile" href="#sujets"><span class="ic c2">🗃️</span>مواضيع البكالوريا</a>
+<a class="tile" href="#bac"><span aria-hidden="true" style="width:96px;height:96px;border-radius:22px;border:1px solid var(--line);background:var(--board);display:grid;place-items:center;font-size:52px">⏳</span>الوقت المتبقي للبكالوريا</a>
+</div>
+</section>
+<section id="bac" hidden>
+<a class="back" href="#home">← رجوع</a>
+<h1>الوقت المتبقي لبكالوريا 2027</h1>
+<p id="left" style="font-size:1.8rem;font-weight:800;text-align:center"></p>
+<p>محسوب على موعد <b>تقديري</b>: الأحد 13 جوان 2027 على 08:30. تأكد منه عند إعلان وزارة التربية الرزنامة الرسمية.</p>
+</section>
+<section id="italia-1" hidden>
+<a class="back" href="#home">← رجوع</a>
+<h1>قسم الإيطالية 1</h1>
+<div class="tiles"><a class="tile" href="#abc"><span class="ic c0">🔤</span>الحروف</a><a class="tile" href="#num"><span class="ic c1">🔢</span>الأرقام</a><a class="tile" href="#pron"><span class="ic c2">🗣️</span>طرق النطق</a><a class="tile" href="#gram"><span class="ic c3">📘</span>القواعد</a><a class="tile" href="#greet"><span class="ic c0">👋</span>التحيات</a><a class="tile" href="#par"><span class="ic c2">✍️</span>الفقرات</a><a class="tile" href="#bacu"><span class="ic c1"></span>البكالوريا</a></div>
+</section>
+<section id="abc" hidden>
+<a class="back" href="#italia-1">← رجوع</a>
+<h1>الحروف</h1>
+<h2>الحروف الإيطالية</h2>
+<p>اضغط على الحرف لتسمع اسمه.</p>
+<div id="abc" dir="ltr" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px"></div>
+<p>J K W X Y تظهر في الكلمات الأجنبية فقط.</p>
+<h2>تمرين الحروف</h2>
+<div id="exL"></div>
+
+</section>
+<section id="num" hidden>
+<a class="back" href="#italia-1">← رجوع</a>
+<h1>الأرقام</h1>
+<h2>الأرقام</h2>
+<p>اضغط على الرقم لتسمعه.</p>
+<div id="nums" dir="ltr" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px"></div>
+<h2>تمرين الأرقام</h2>
+<div id="exN"></div>
+
+</section>
+<section id="pron" hidden>
+<a class="back" href="#italia-1">← رجوع</a>
+<h1>طرق النطق</h1>
+<h2>قواعد النطق</h2>
+<ul>
+<li><bdi>ca, co, cu</bdi>: ك (casa). أما <bdi>ce, ci</bdi>: تش (ciao).</li>
+<li><bdi>ga, go, gu</bdi>: g كالجيم المصرية (gatto). أما <bdi>ge, gi</bdi>: دج (gelato).</li>
+<li><bdi>che, chi</bdi>: ك (chi = كي). و<bdi>ghe, ghi</bdi>: g كالجيم المصرية.</li>
+<li><bdi>gn</bdi>: ني مدغمة (bagno).</li>
+<li><bdi>gli</bdi>: لي مدغمة (famiglia).</li>
+<li><bdi>sce, sci</bdi>: ش (sciarpa).</li>
+<li>H لا يُنطق (hotel).</li>
+<li>الحرف المضاعف يُنطق مشددًا (nonna).</li>
+</ul>
+
+</section>
+<section id="gram" hidden>
+<a class="back" href="#italia-1">← رجوع</a>
+<h1>القواعد</h1>
+<div class="card"><h2>essere (يكون)</h2><p></p><div class="ex" dir="ltr"><div>io <b>sono</b></div><div>tu <b>sei</b></div><div>lui / lei <b>è</b></div><div>noi <b>siamo</b></div><div>voi <b>siete</b></div><div>loro <b>sono</b></div></div></div><div class="card"><h2>avere (يملك)</h2><p></p><div class="ex" dir="ltr"><div>io <b>ho</b></div><div>tu <b>hai</b></div><div>lui / lei <b>ha</b></div><div>noi <b>abbiamo</b></div><div>voi <b>avete</b></div><div>loro <b>hanno</b></div></div></div><div class="card"><h2>الحاضر: أفعال -are</h2><p>parlare = يتكلم</p><div class="ex" dir="ltr"><div>io <b>parlo</b></div><div>tu <b>parli</b></div><div>lui / lei <b>parla</b></div><div>noi <b>parliamo</b></div><div>voi <b>parlate</b></div><div>loro <b>parlano</b></div></div></div><div class="card"><h2>الحاضر: أفعال -ere</h2><p>scrivere = يكتب</p><div class="ex" dir="ltr"><div>io <b>scrivo</b></div><div>tu <b>scrivi</b></div><div>lui / lei <b>scrive</b></div><div>noi <b>scriviamo</b></div><div>voi <b>scrivete</b></div><div>loro <b>scrivono</b></div></div></div><div class="card"><h2>الحاضر: أفعال -ire</h2><p>dormire = ينام</p><div class="ex" dir="ltr"><div>io <b>dormo</b></div><div>tu <b>dormi</b></div><div>lui / lei <b>dorme</b></div><div>noi <b>dormiamo</b></div><div>voi <b>dormite</b></div><div>loro <b>dormono</b></div></div></div><div class="card"><h2>andare (يذهب)</h2><p>فعل شاذ</p><div class="ex" dir="ltr"><div>io <b>vado</b></div><div>tu <b>vai</b></div><div>lui / lei <b>va</b></div><div>noi <b>andiamo</b></div><div>voi <b>andate</b></div><div>loro <b>vanno</b></div></div></div><div class="card"><h2>fare (يفعل)</h2><p>فعل شاذ</p><div class="ex" dir="ltr"><div>io <b>faccio</b></div><div>tu <b>fai</b></div><div>lui / lei <b>fa</b></div><div>noi <b>facciamo</b></div><div>voi <b>fate</b></div><div>loro <b>fanno</b></div></div></div><div class="card"><h2>أدوات التعريف</h2><p>تتبع جنس الاسم وعدده وأول حرف فيه</p><div class="ex" dir="ltr"><div>il libro → i libri</div><div>lo zio → gli zii</div><div>l’amico → gli amici</div><div>la casa → le case</div><div>l’amica → le amiche</div></div></div><div class="card"><h2>المفرد والجمع</h2><p></p><div class="ex" dir="ltr"><div>-o → -i : ragazzo, ragazzi</div><div>-a → -e : ragazza, ragazze</div><div>-e → -i : padre, padri</div></div></div><div class="card"><h2>الصفة</h2><p>تتبع الاسم في الجنس والعدد</p><div class="ex" dir="ltr"><div>un ragazzo alto</div><div>una ragazza alta</div><div>ragazzi alti</div><div>ragazze alte</div></div></div><div class="card"><h2>النفي والسؤال</h2><p>non قبل الفعل، والسؤال بنبرة الصوت</p><div class="ex" dir="ltr"><div>Non parlo francese.</div><div>Parli italiano?</div><div>Chi? Che cosa? Dove?</div><div>Quando? Come? Perché?</div></div></div><div class="card"><h2>حروف الجر</h2><p></p><div class="ex" dir="ltr"><div>di : من (ملكية)</div><div>a : إلى</div><div>da : من (مكان)</div><div>in : في</div><div>con : مع</div><div>su : على</div><div>per : لأجل</div></div></div>
+<h2>تمرين</h2><div id="exG"></div>
+</section>
+<section id="greet" hidden>
+<a class="back" href="#italia-1">← رجوع</a>
+<h1>التحيات</h1>
+<h2>التحيات</h2>
+<div class="board" id="board"></div>
+<p id="msg" role="status"></p>
+<h2>اختبر نفسك</h2>
+<p id="q"></p>
+<div class="opts" id="opts"></div>
+<p id="res" role="status"></p>
+<button id="next" hidden>السؤال التالي</button>
+
+</section>
+<section id="bacu" hidden>
+<a class="back" href="#italia-1">← رجوع</a>
+<h1>وحدات البكالوريا</h1>
+<div class="tiles"><a class="tile" href="#u1"><span class="ic c0">👨‍👩‍👧</span><bdi>1. La famiglia</bdi></a><a class="tile" href="#u2"><span class="ic c1">🌳</span><bdi>2. L’ambiente</bdi></a><a class="tile" href="#u3"><span class="ic c2">🍕</span><bdi>3. La cucina italiana</bdi></a><a class="tile" href="#u4"><span class="ic c3">👗</span><bdi>4. La moda italiana</bdi></a><a class="tile" href="#u5"><span class="ic c0">📺</span><bdi>5. I mezzi di diffusione</bdi></a><a class="tile" href="#u6"><span class="ic c1">⚽</span><bdi>6. Lo sport</bdi></a><a class="tile" href="#u7"><span class="ic c2">🩺</span><bdi>7. La salute</bdi></a></div><h2>خطة الإيطالية للباكالوريا</h2>
+<ul>
+<li><b>جانفي:</b> <bdi>1. La famiglia (العائلة)</bdi><br>الملكية، imperfetto، passato prossimo أم imperfetto، أدوات الاستفهام والتعجب.</li>
+<li><b>جانفي:</b> <bdi>2. L’ambiente (البيئة)</bdi><br>الأمر المباشر، ظروف mente-، الضمائر غير المحددة، bisogna + المصدر.</li>
+<li><b>فيفري:</b> <bdi>3. La cucina italiana (المطبخ)</bdi><br>condizionale presente، volerci وmetterci، ci وne (وراجع futuro).</li>
+<li><b>مارس:</b> <bdi>4. La moda italiana (الموضة)</bdi><br>صفات وضمائر الإشارة، درجات الصفة.</li>
+<li><b>أفريل:</b> <bdi>5. I mezzi di diffusione (وسائل الإعلام)</bdi><br>ضمائر المفعول المباشر، تعابير meno.</li>
+<li><b>ماي:</b> <bdi>6. Lo sport (الرياضة)</bdi><br>ضمائر المفعول غير المباشر، ومع الأفعال المساعدة.</li>
+<li><b>ماي:</b> <bdi>7. La salute (الصحة)</bdi><br>الأمر مع الضمائر، جمع أعضاء الجسم الشاذ (a-).</li>
+</ul>
+<p>جوان: مراجعة ومواضيع بكالوريا سابقة.</p>
+<p><b>كل يوم (45 دقيقة):</b> 15 دقيقة للمفردات، و15 للقواعد، و15 للقراءة أو الكتابة.</p>
+
+</section>
+<section id="u1" hidden>
+<a class="back" href="#bacu">← رجوع</a>
+<h1><bdi>Unità uno: La famiglia</bdi></h1>
+<h2>شرح الوحدة</h2><div class="card"><p dir="ltr" lang="it">La famiglia è il primo gruppo della nostra vita: genitori, figli e nonni. In famiglia ci aiutiamo e ci vogliamo bene.</p><p>العائلة هي أول جماعة في حياتنا: الوالدان والأبناء والأجداد. في العائلة نتعاون ونحب بعضنا.</p></div><h2>المفردات</h2><p>اضغط لتسمع.</p><div id="w1" class="voc" dir="ltr"></div><h2>دروس الوحدة</h2><div class="card"><h2>الملكية</h2><p>مع قريب مفرد بلا أداة</p><div class="ex" dir="ltr"><div>mio padre</div><div>tua madre</div><div>i miei fratelli</div><div>le mie sorelle</div></div></div><div class="card"><h2>imperfetto</h2><p>عادة أو وصف في الماضي</p><div class="ex" dir="ltr"><div>io <b>giocavo</b></div><div>tu <b>giocavi</b></div><div>lui / lei <b>giocava</b></div><div>noi <b>giocavamo</b></div><div>voi <b>giocavate</b></div><div>loro <b>giocavano</b></div></div></div><div class="card"><h2>passato prossimo أم imperfetto</h2><p>الأول لحدث انتهى، والثاني للعادة والوصف</p><div class="ex" dir="ltr"><div>Ieri ho giocato.</div><div>Da piccolo giocavo.</div></div></div><div class="card"><h2>الاستفهام والتعجب</h2><p></p><div class="ex" dir="ltr"><div>Quanti anni hai?</div><div>Che bella famiglia!</div></div></div><h2>تمرين المفردات</h2><div id="a1"></div><h2>تمرين القواعد</h2><div id="b1"></div>
+</section>
+<section id="u2" hidden>
+<a class="back" href="#bacu">← رجوع</a>
+<h1><bdi>Unità due: L’ambiente</bdi></h1>
+<h2>شرح الوحدة</h2><div class="card"><p dir="ltr" lang="it">L’ambiente è tutto quello che ci circonda: aria, acqua, alberi e animali. Dobbiamo proteggerlo e non inquinare.</p><p>البيئة هي كل ما يحيط بنا: الهواء والماء والأشجار والحيوانات. علينا أن نحميها ولا نلوثها.</p></div><h2>المفردات</h2><p>اضغط لتسمع.</p><div id="w2" class="voc" dir="ltr"></div><h2>دروس الوحدة</h2><div class="card"><h2>الأمر المباشر</h2><p></p><div class="ex" dir="ltr"><div>(tu) Chiudi l’acqua!</div><div>(noi) Puliamo il parco!</div><div>(voi) Riciclate!</div><div>(tu, نفي) Non buttare!</div></div></div><div class="card"><h2>الظروف بـ mente</h2><p>من مؤنث الصفة</p><div class="ex" dir="ltr"><div>lenta → lentamente</div><div>veloce → velocemente</div><div>facile → facilmente</div></div></div><div class="card"><h2>الضمائر غير المحددة</h2><p></p><div class="ex" dir="ltr"><div>qualcuno : أحد ما</div><div>qualcosa : شيء ما</div><div>nessuno : لا أحد</div><div>niente : لا شيء</div><div>tutti : الجميع</div></div></div><div class="card"><h2>bisogna + المصدر</h2><p>يجب</p><div class="ex" dir="ltr"><div>Bisogna riciclare.</div></div></div><h2>تمرين المفردات</h2><div id="a2"></div><h2>تمرين القواعد</h2><div id="b2"></div>
+</section>
+<section id="u3" hidden>
+<a class="back" href="#bacu">← رجوع</a>
+<h1><bdi>Unità tre: La cucina italiana</bdi></h1>
+<h2>شرح الوحدة</h2><div class="card"><p dir="ltr" lang="it">La cucina italiana è famosa nel mondo per la pasta e la pizza. Usa ingredienti semplici e freschi.</p><p>المطبخ الإيطالي مشهور في العالم بالعجائن والبيتزا، ويستعمل مكونات بسيطة وطازجة.</p></div><h2>المفردات</h2><p>اضغط لتسمع.</p><div id="w3" class="voc" dir="ltr"></div><h2>دروس الوحدة</h2><div class="card"><h2>condizionale presente</h2><p>للطلب بأدب والتمني</p><div class="ex" dir="ltr"><div>io <b>vorrei</b></div><div>tu <b>vorresti</b></div><div>lui / lei <b>vorrebbe</b></div><div>noi <b>vorremmo</b></div><div>voi <b>vorreste</b></div><div>loro <b>vorrebbero</b></div></div></div><div class="card"><h2>volerci و metterci</h2><p>المدة اللازمة</p><div class="ex" dir="ltr"><div>Ci vuole un’ora.</div><div>Ci vogliono due ore.</div><div>Ci metto un’ora.</div></div></div><div class="card"><h2>ci و ne</h2><p>ci للمكان، ne للكمية</p><div class="ex" dir="ltr"><div>Vai a Roma? Sì, ci vado.</div><div>Quante mele? Ne prendo due.</div></div></div><div class="card"><h2>futuro</h2><p>المستقبل</p><div class="ex" dir="ltr"><div>io <b>mangerò</b></div><div>tu <b>mangerai</b></div><div>lui / lei <b>mangerà</b></div><div>noi <b>mangeremo</b></div><div>voi <b>mangerete</b></div><div>loro <b>mangeranno</b></div></div></div><h2>تمرين المفردات</h2><div id="a3"></div><h2>تمرين القواعد</h2><div id="b3"></div>
+</section>
+<section id="u4" hidden>
+<a class="back" href="#bacu">← رجوع</a>
+<h1><bdi>Unità quattro: La moda italiana</bdi></h1>
+<h2>شرح الوحدة</h2><div class="card"><p dir="ltr" lang="it">La moda italiana è conosciuta per l’eleganza. Milano è una delle capitali della moda.</p><p>الموضة الإيطالية معروفة بالأناقة، وميلانو من عواصم الموضة.</p></div><h2>المفردات</h2><p>اضغط لتسمع.</p><div id="w4" class="voc" dir="ltr"></div><h2>دروس الوحدة</h2><div class="card"><h2>الإشارة</h2><p></p><div class="ex" dir="ltr"><div>questo / questa</div><div>questi / queste</div><div>quel / quella</div><div>quei / quelle</div></div></div><div class="card"><h2>درجات الصفة</h2><p></p><div class="ex" dir="ltr"><div>più bello di… : أجمل من</div><div>meno caro di… : أقل غلاء من</div><div>bello come… : جميل مثل</div><div>bellissimo : جميل جدا</div></div></div><h2>تمرين المفردات</h2><div id="a4"></div><h2>تمرين القواعد</h2><div id="b4"></div>
+</section>
+<section id="u5" hidden>
+<a class="back" href="#bacu">← رجوع</a>
+<h1><bdi>Unità cinque: I mezzi di diffusione</bdi></h1>
+<h2>شرح الوحدة</h2><div class="card"><p dir="ltr" lang="it">I mezzi di diffusione ci informano e ci divertono: giornali, radio, televisione e Internet.</p><p>وسائل الإعلام تخبرنا وتسلينا: الجرائد والراديو والتلفاز والإنترنت.</p></div><h2>المفردات</h2><p>اضغط لتسمع.</p><div id="w5" class="voc" dir="ltr"></div><h2>دروس الوحدة</h2><div class="card"><h2>ضمائر المفعول المباشر</h2><p>قبل الفعل المصرف</p><div class="ex" dir="ltr"><div>mi, ti, lo, la</div><div>ci, vi, li, le</div><div>Il film? Lo guardo.</div></div></div><div class="card"><h2>تعابير meno</h2><p></p><div class="ex" dir="ltr"><div>più o meno : تقريبا</div><div>meno male : الحمد لله</div><div>sempre meno : أقل فأقل</div></div></div><h2>تمرين المفردات</h2><div id="a5"></div><h2>تمرين القواعد</h2><div id="b5"></div>
+</section>
+<section id="u6" hidden>
+<a class="back" href="#bacu">← رجوع</a>
+<h1><bdi>Unità sei: Lo sport</bdi></h1>
+<h2>شرح الوحدة</h2><div class="card"><p dir="ltr" lang="it">Lo sport fa bene al corpo e alla mente. In Italia il calcio è molto popolare.</p><p>الرياضة مفيدة للجسم والعقل، وكرة القدم مشهورة جدا في إيطاليا.</p></div><h2>المفردات</h2><p>اضغط لتسمع.</p><div id="w6" class="voc" dir="ltr"></div><h2>دروس الوحدة</h2><div class="card"><h2>ضمائر المفعول غير المباشر</h2><p></p><div class="ex" dir="ltr"><div>mi, ti, gli, le</div><div>ci, vi, gli</div><div>Le scrivo. : أكتب لها</div></div></div><div class="card"><h2>مع الأفعال المساعدة</h2><p>قبل الفعل أو ملتصقة بالمصدر</p><div class="ex" dir="ltr"><div>Gli posso parlare.</div><div>Posso parlargli.</div></div></div><h2>تمرين المفردات</h2><div id="a6"></div><h2>تمرين القواعد</h2><div id="b6"></div>
+</section>
+<section id="u7" hidden>
+<a class="back" href="#bacu">← رجوع</a>
+<h1><bdi>Unità sette: La salute</bdi></h1>
+<h2>شرح الوحدة</h2><div class="card"><p dir="ltr" lang="it">La salute è molto importante. Per stare bene mangiamo sano, dormiamo bene e facciamo sport.</p><p>الصحة مهمة جدا. لنكون بخير نأكل أكلا صحيا وننام جيدا ونمارس الرياضة.</p></div><h2>المفردات</h2><p>اضغط لتسمع.</p><div id="w7" class="voc" dir="ltr"></div><h2>دروس الوحدة</h2><div class="card"><h2>الأمر مع الضمائر</h2><p>الضمير يلتصق بالفعل</p><div class="ex" dir="ltr"><div>Alzati!</div><div>Ascoltami!</div><div>Non ti preoccupare!</div></div></div><div class="card"><h2>جمع أعضاء الجسم الشاذ</h2><p></p><div class="ex" dir="ltr"><div>il braccio → le braccia</div><div>il dito → le dita</div><div>il labbro → le labbra</div><div>l’osso → le ossa</div><div>il ginocchio → le ginocchia</div></div></div><h2>تمرين المفردات</h2><div id="a7"></div><h2>تمرين القواعد</h2><div id="b7"></div>
+</section>
+<section id="par" hidden>
+<a class="back" href="#italia-1">← رجوع</a>
+<h1>فقرات البكالوريا</h1>
+<div class="tiles"><a class="tile" href="#p1"><span class="ic c1">👨‍👩‍👧</span><bdi>1. La famiglia</bdi></a><a class="tile" href="#p2"><span class="ic c2">🌳</span><bdi>2. L’ambiente</bdi></a><a class="tile" href="#p3"><span class="ic c3">🍕</span><bdi>3. La cucina</bdi></a><a class="tile" href="#p4"><span class="ic c0">👗</span><bdi>4. La moda</bdi></a><a class="tile" href="#p5"><span class="ic c1">📺</span><bdi>5. I media</bdi></a><a class="tile" href="#p6"><span class="ic c2">⚽</span><bdi>6. Lo sport</bdi></a><a class="tile" href="#p7"><span class="ic c3">🩺</span><bdi>7. La salute</bdi></a></div>
+</section>
+<section id="p1" hidden>
+<a class="back" href="#par">← رجوع</a>
+<h1><bdi>La mia famiglia</bdi></h1>
+<div class="card"><p dir="ltr" lang="it">La mia famiglia è piccola. Siamo in quattro: mio padre, mia madre, mia sorella e io. Mio padre lavora e mia madre è molto gentile. La sera mangiamo insieme e parliamo. Amo molto la mia famiglia. Mio padre si chiama Karim e va al lavoro ogni mattina. Mia madre si occupa della casa e ci aiuta a studiare. Mia sorella è più piccola di me ed è molto simpatica. Nel fine settimana visitiamo i nonni. Per me la famiglia è la cosa più preziosa.</p></div>
+<h2>الترجمة</h2><div class="card"><p>عائلتي صغيرة. نحن أربعة: أبي وأمي وأختي وأنا. أبي يعمل وأمي لطيفة جدا. في المساء نأكل معا ونتحدث. أحب عائلتي كثيرا. أبي اسمه كريم ويذهب إلى العمل كل صباح. أمي تهتم بالبيت وتساعدنا على الدراسة. أختي أصغر مني وهي لطيفة جدا. في نهاية الأسبوع نزور الأجداد. العائلة بالنسبة لي أغلى شيء.</p></div>
+</section>
+<section id="p2" hidden>
+<a class="back" href="#par">← رجوع</a>
+<h1><bdi>La protezione dell’ambiente</bdi></h1>
+<div class="card"><p dir="ltr" lang="it">L’ambiente è la nostra casa. Oggi l’inquinamento è un grande problema. Per proteggere la natura, dobbiamo piantare alberi, risparmiare l’acqua e riciclare i rifiuti. Tutti siamo responsabili. Le fabbriche e le macchine inquinano l’aria. Molte persone buttano i rifiuti per strada o nel mare. È una cosa molto grave. Possiamo usare l’autobus o la bicicletta. Dobbiamo anche tenere pulito il nostro quartiere. Se proteggiamo l’ambiente, avremo un futuro migliore.</p></div>
+<h2>الترجمة</h2><div class="card"><p>البيئة هي بيتنا. التلوث اليوم مشكل كبير. لحماية الطبيعة علينا أن نغرس الأشجار ونقتصد الماء ونعيد تدوير النفايات. كلنا مسؤولون. المصانع والسيارات تلوث الهواء. كثير من الناس يرمون النفايات في الشارع أو في البحر، وهذا أمر خطير. يمكننا استعمال الحافلة أو الدراجة. ويجب أن نحافظ على نظافة حينا. إذا حمينا البيئة سيكون لنا مستقبل أفضل.</p></div>
+</section>
+<section id="p3" hidden>
+<a class="back" href="#par">← رجوع</a>
+<h1><bdi>Il mio piatto preferito</bdi></h1>
+<div class="card"><p dir="ltr" lang="it">Mi piace molto la cucina. Il mio piatto preferito è il cuscus. Mia madre lo prepara il venerdì con verdura e carne. È buono e sano. Mi piace anche la pizza italiana. Il venerdì tutta la famiglia si riunisce a tavola. Mia madre comincia a cucinare la mattina. Io la aiuto a preparare l’insalata. Dopo il cuscus beviamo il tè e mangiamo la frutta. La cucina algerina è ricca e varia. Un giorno vorrei imparare a cucinare bene.</p></div>
+<h2>الترجمة</h2><div class="card"><p>أحب الطبخ كثيرا. طبقي المفضل هو الكسكسي. تحضره أمي يوم الجمعة بالخضر واللحم. إنه لذيذ وصحي. وأحب أيضا البيتزا الإيطالية. يوم الجمعة تجتمع العائلة كلها حول المائدة. تبدأ أمي الطبخ صباحا وأساعدها في تحضير السلطة. بعد الكسكسي نشرب الشاي ونأكل الفواكه. المطبخ الجزائري غني ومتنوع. أود يوما أن أتعلم الطبخ جيدا.</p></div>
+</section>
+<section id="p4" hidden>
+<a class="back" href="#par">← رجوع</a>
+<h1><bdi>La moda e i giovani</bdi></h1>
+<div class="card"><p dir="ltr" lang="it">La moda è importante per i giovani. Mi piacciono i vestiti semplici e comodi. Di solito porto i jeans e una maglietta. Non è necessario comprare vestiti cari per essere eleganti. Ogni stagione ha i suoi vestiti: in inverno porto il cappotto e in estate abiti leggeri. Molti giovani seguono la moda su Internet. L’Italia è famosa per i suoi grandi stilisti. In Algeria amiamo anche i vestiti tradizionali, soprattutto nelle feste. Secondo me, l’importante è essere puliti e ordinati.</p></div>
+<h2>الترجمة</h2><div class="card"><p>الموضة مهمة للشباب. تعجبني الملابس البسيطة والمريحة. عادة ألبس الجينز وقميصا قصيرا. ليس ضروريا شراء ملابس غالية لتكون أنيقا. لكل فصل ملابسه: في الشتاء ألبس المعطف وفي الصيف ملابس خفيفة. كثير من الشباب يتابعون الموضة على الإنترنت. إيطاليا مشهورة بمصمميها الكبار. في الجزائر نحب أيضا اللباس التقليدي خاصة في الأعياد. في رأيي المهم أن تكون نظيفا ومرتبا.</p></div>
+</section>
+<section id="p5" hidden>
+<a class="back" href="#par">← رجوع</a>
+<h1><bdi>Internet nella nostra vita</bdi></h1>
+<div class="card"><p dir="ltr" lang="it">Oggi Internet è molto importante. Con il telefono possiamo studiare, leggere le notizie e parlare con gli amici. Ma non dobbiamo passare troppo tempo davanti allo schermo. Anche la televisione e la radio sono mezzi utili. Ci informano su quello che succede nel mondo. Io uso Internet per cercare le lezioni e imparare le lingue. Purtroppo ci sono anche notizie false. Per questo dobbiamo controllare le informazioni. Internet è utile se lo usiamo bene.</p></div>
+<h2>الترجمة</h2><div class="card"><p>الإنترنت اليوم مهم جدا. بالهاتف يمكننا الدراسة وقراءة الأخبار والحديث مع الأصدقاء. لكن لا يجب قضاء وقت طويل أمام الشاشة. التلفاز والراديو أيضا وسائل مفيدة، تخبرنا بما يحدث في العالم. أستعمل الإنترنت للبحث عن الدروس وتعلم اللغات. للأسف توجد أخبار كاذبة، لذلك يجب التأكد من المعلومات. الإنترنت مفيد إذا أحسنا استعماله.</p></div>
+</section>
+<section id="p6" hidden>
+<a class="back" href="#par">← رجوع</a>
+<h1><bdi>I vantaggi dello sport</bdi></h1>
+<div class="card"><p dir="ltr" lang="it">Lo sport è utile per la salute. Ci rende forti e riduce lo stress. Il mio sport preferito è il calcio. Gioco con i miei amici due volte alla settimana. Lo sport ci insegna il rispetto. Possiamo praticare molti sport, come il nuoto, la corsa o la pallavolo. Non è necessario andare in palestra: si può camminare ogni giorno. Lo sport aiuta anche a studiare meglio. Quando la nazionale gioca, tutti gli algerini sono contenti. Per questo consiglio a tutti di fare sport.</p></div>
+<h2>الترجمة</h2><div class="card"><p>الرياضة مفيدة للصحة. تجعلنا أقوياء وتقلل التوتر. رياضتي المفضلة كرة القدم. ألعب مع أصدقائي مرتين في الأسبوع. الرياضة تعلمنا الاحترام. يمكننا ممارسة رياضات كثيرة كالسباحة والجري والكرة الطائرة. ليس ضروريا الذهاب إلى القاعة، يمكن المشي كل يوم. الرياضة تساعد أيضا على الدراسة بشكل أفضل. عندما يلعب المنتخب يفرح كل الجزائريين. لهذا أنصح الجميع بممارسة الرياضة.</p></div>
+</section>
+<section id="p7" hidden>
+<a class="back" href="#par">← رجوع</a>
+<h1><bdi>Come stare in buona salute</bdi></h1>
+<div class="card"><p dir="ltr" lang="it">La salute è un tesoro. Per stare bene, bisogna mangiare frutta e verdura, bere acqua, dormire bene e fare sport. Non bisogna fumare. Quando siamo malati, andiamo dal medico. Molte malattie vengono da una cattiva alimentazione. È meglio evitare troppi dolci e bibite gassate. Bisogna anche lavarsi le mani prima di mangiare. In inverno ci copriamo bene per evitare il raffreddore. Il medico ci consiglia di muoverci ogni giorno. Prevenire è meglio che curare.</p></div>
+<h2>الترجمة</h2><div class="card"><p>الصحة كنز. لنكون بخير يجب أكل الفواكه والخضر وشرب الماء والنوم جيدا وممارسة الرياضة. ولا يجب التدخين. عندما نمرض نذهب إلى الطبيب. كثير من الأمراض سببها التغذية السيئة. من الأفضل تجنب الإكثار من الحلويات والمشروبات الغازية. ويجب غسل اليدين قبل الأكل. في الشتاء نلبس جيدا لتجنب الزكام. الطبيب ينصحنا بالحركة كل يوم. الوقاية خير من العلاج.</p></div>
+</section>
+<section id="plan" hidden>
+<a class="back" href="#home">← رجوع</a>
+<header class="hero"><h1>خطتي </h1><p id="phase"></p></header>
+<nav class="tabs"><button data-t="day">اليوم</button><button data-t="focus">تركيز</button><button data-t="stats">تقدمي</button><button data-t="more">المزيد</button></nav>
+<div id="t-day"><div class="card" id="goals"></div>
+<div class="card"><input id="tn" placeholder="اكتب مهمة جديدة"><select id="ts"></select><select id="tm"><option value="25">25 د</option><option value="50" selected>50 د</option></select><button id="add">أضف</button> <button id="sug">اقترح مهام اليوم</button></div>
+<div id="list"></div></div>
+<div id="t-focus" hidden><div class="card" style="text-align:center"><select id="fs"></select><p id="clock"></p><div id="durs"></div><p><button id="go"></button> <button id="rst">إعادة</button> <button id="brk">راحة 5 د</button></p></div></div>
+<div id="t-stats" hidden><div class="card" id="sum"></div><div class="card" id="bars"></div></div>
+<div id="t-more" hidden><div class="card"><label>بداية الخطة <input type="date" id="start"></label></div>
+<div class="card"><h2>دفتر اليوم</h2><textarea id="note" rows="4" placeholder="ماذا فهمت؟ ماذا ستراجع؟"></textarea></div>
+<h2>البرنامج الأسبوعي</h2><div id="week"></div></div>
+</section>
+<section id="sujets" hidden>
+<a class="back" href="#home">← رجوع</a>
+<h1>مواضيع البكالوريا</h1>
+<p>شعبة لغات أجنبية، من 2010.</p>
+<div class="tiles"><a class="tile" href="#s-italian"><span class="ic c0">🇮🇹</span>الإيطالية</a><a class="tile" href="#s-ar"><span class="ic c1">📖</span>اللغة العربية</a><a class="tile" href="#s-ph"><span class="ic c2">💭</span>الفلسفة</a><a class="tile" href="#s-fr"><span class="ic c3">🇫🇷</span>الفرنسية</a><a class="tile" href="#s-en"><span class="ic c0">🇬🇧</span>الإنجليزية</a><a class="tile" href="#s-hg"><span class="ic c1">🌍</span>التاريخ والجغرافيا</a><a class="tile" href="#s-ma"><span class="ic c2">➗</span>الرياضيات</a><a class="tile" href="#s-is"><span class="ic c3">🕌</span>العلوم الإسلامية</a><a class="tile" href="#s-tz"><span class="ic c0">ⵣ</span>الأمازيغية</a></div>
+</section>
+<section id="s-italian" hidden>
+<a class="back" href="#sujets">← رجوع</a>
+<h1>الإيطالية</h1>
+<p>اختر السنة، ثم اضغط على مادة الإيطالية في الموقع الذي يفتح (موقع الدراسة الجزائري).</p>
+<div class="card">بكالوريا 2025 مباشرة: <a href="https://eddirasa.com/bac-le-italian-2025/" target="_blank" rel="noopener">الموضوع</a></div>
+<div class="grid yrs"></div>
+</section>
+<section id="s-ar" hidden>
+<a class="back" href="#sujets">← رجوع</a>
+<h1>اللغة العربية</h1>
+<p>اختر السنة، ثم اضغط على مادة اللغة العربية في الموقع الذي يفتح (موقع الدراسة الجزائري).</p>
+<div class="card">بكالوريا 2025 مباشرة: <a href="https://eddirasa.com/bac-le-arabic-2025/" target="_blank" rel="noopener">الموضوع</a></div>
+<div class="grid yrs"></div>
+</section>
+<section id="s-ph" hidden>
+<a class="back" href="#sujets">← رجوع</a>
+<h1>الفلسفة</h1>
+<p>اختر السنة، ثم اضغط على مادة الفلسفة في الموقع الذي يفتح (موقع الدراسة الجزائري).</p>
+<div class="card">بكالوريا 2025 مباشرة: <a href="https://eddirasa.com/bac-le-philosophy-2025/" target="_blank" rel="noopener">الموضوع</a></div>
+<div class="grid yrs"></div>
+</section>
+<section id="s-fr" hidden>
+<a class="back" href="#sujets">← رجوع</a>
+<h1>الفرنسية</h1>
+<p>اختر السنة، ثم اضغط على مادة الفرنسية في الموقع الذي يفتح (موقع الدراسة الجزائري).</p>
+<div class="card">بكالوريا 2025 مباشرة: <a href="https://eddirasa.com/bac-le-francais-2025/" target="_blank" rel="noopener">الموضوع</a></div>
+<div class="grid yrs"></div>
+</section>
+<section id="s-en" hidden>
+<a class="back" href="#sujets">← رجوع</a>
+<h1>الإنجليزية</h1>
+<p>اختر السنة، ثم اضغط على مادة الإنجليزية في الموقع الذي يفتح (موقع الدراسة الجزائري).</p>
+<div class="card">بكالوريا 2025 مباشرة: <a href="https://eddirasa.com/bac-le-english-2025/" target="_blank" rel="noopener">الموضوع</a></div>
+<div class="grid yrs"></div>
+</section>
+<section id="s-hg" hidden>
+<a class="back" href="#sujets">← رجوع</a>
+<h1>التاريخ والجغرافيا</h1>
+<p>اختر السنة، ثم اضغط على مادة التاريخ والجغرافيا في الموقع الذي يفتح (موقع الدراسة الجزائري).</p>
+<div class="card">بكالوريا 2025 مباشرة: <a href="https://eddirasa.com/bac-le-his-geo-2025/" target="_blank" rel="noopener">الموضوع</a></div>
+<div class="grid yrs"></div>
+</section>
+<section id="s-ma" hidden>
+<a class="back" href="#sujets">← رجوع</a>
+<h1>الرياضيات</h1>
+<p>اختر السنة، ثم اضغط على مادة الرياضيات في الموقع الذي يفتح (موقع الدراسة الجزائري).</p>
+<div class="card">بكالوريا 2025 مباشرة: <a href="https://eddirasa.com/bac-let-maths-2025/" target="_blank" rel="noopener">الموضوع</a></div>
+<div class="grid yrs"></div>
+</section>
+<section id="s-is" hidden>
+<a class="back" href="#sujets">← رجوع</a>
+<h1>العلوم الإسلامية</h1>
+<p>اختر السنة، ثم اضغط على مادة العلوم الإسلامية في الموقع الذي يفتح (موقع الدراسة الجزائري).</p>
+<div class="card">بكالوريا 2025 مباشرة: <a href="https://eddirasa.com/bac-islamic-2025/" target="_blank" rel="noopener">الموضوع</a></div>
+<div class="grid yrs"></div>
+</section>
+<section id="s-tz" hidden>
+<a class="back" href="#sujets">← رجوع</a>
+<h1>الأمازيغية</h1>
+<p>اختر السنة، ثم اضغط على مادة الأمازيغية في الموقع الذي يفتح (موقع الدراسة الجزائري).</p>
+<div class="card">بكالوريا 2025 مباشرة: <a href="https://eddirasa.com/bac-tamazigh-2025/" target="_blank" rel="noopener">الموضوع</a></div>
+<div class="grid yrs"></div>
+</section>
+</main>
+<script>
+const W=[["Ciao","تشاو","مرحبًا (بين الأصدقاء)"],["Buongiorno","بوونجورنو","صباح الخير"],["Buonasera","بووناسيرا","مساء الخير"],["Come stai?","كومي ستاي","كيف حالك؟"],["Sto bene, grazie","ستو بيني، غراتسييي","بخير، شكرًا"],["Mi chiamo ...","مي كيامو","اسمي ..."],["Arrivederci","أريفيديرتشي","إلى اللقاء"]];
+const $=i=>document.getElementById(i);
+W.forEach(([it,ar,m])=>{const r=document.createElement('div');r.className='row';r.innerHTML=`<div><div class="it" lang="it">${it}</div>${m}<br><small>النطق: ${ar}</small></div>`;const b=document.createElement('button');b.textContent='🔊 اسمع';b.onclick=()=>say(it.replace('...',''));r.append(b);$('board').append(r)});
+'A a,B bi,C ci,D di,E e,F effe,G gi,H acca,I i,L elle,M emme,N enne,O o,P pi,Q cu,R erre,S esse,T ti,U u,V vu,Z zeta'.split(',').forEach(x=>{const[l,n]=x.split(' ');const b=document.createElement('button');b.innerHTML=`<b>${l}</b><br><small>${n}</small>`;b.onclick=()=>say(n);$('abc').append(b)});
+const N='0 zero,1 uno,2 due,3 tre,4 quattro,5 cinque,6 sei,7 sette,8 otto,9 nove,10 dieci,11 undici,12 dodici,13 tredici,14 quattordici,15 quindici,16 sedici,17 diciassette,18 diciotto,19 diciannove,20 venti,30 trenta,40 quaranta,50 cinquanta,60 sessanta,70 settanta,80 ottanta,90 novanta,100 cento'.split(',').map(x=>x.split(' '));
+N.forEach(([d,w])=>{const b=document.createElement('button');b.innerHTML=`<b>${d}</b><br><small>${w}</small>`;b.onclick=()=>say(w);$('nums').append(b)});
+function exercise(id,items,ask){const box=$(id);const pick=()=>items[Math.random()*items.length|0];(function round(){const good=pick(),set=new Set([good]);while(set.size<3)set.add(pick());box.innerHTML=`<p>${ask(good)}</p><div class="opts"></div><p role="status"></p>`;const opts=box.children[1],res=box.children[2];[...set].sort(()=>Math.random()-.5).forEach(o=>{const b=document.createElement('button');b.textContent=o[0];b.onclick=()=>{if(o===good){b.className='ok';res.textContent='صحيح!';setTimeout(round,900)}else{b.className='no';res.textContent='حاول مرة أخرى.'}};opts.append(b)})})()}
+exercise('exL','A a,B bi,C ci,D di,E e,F effe,G gi,H acca,I i,L elle,M emme,N enne,O o,P pi,Q cu,R erre,S esse,T ti,U u,V vu,Z zeta'.split(',').map(x=>x.split(' ')),g=>`ما الحرف الذي اسمه <bdi><b>${g[1]}</b></bdi>؟`);
+exercise('exN',N,g=>`أين الرقم <bdi><b>${g[1]}</b></bdi>؟`);
+function route(){const all=[...document.querySelectorAll('main>section')],h=location.hash.slice(1),v=all.some(x=>x.id===h)?h:'home';all.forEach(x=>x.hidden=x.id!==v);scrollTo(0,0)}
+function tick(){const m=Math.max(0,Math.floor((Date.parse('2027-06-13T08:30:00+01:00')-Date.now())/60000));$('left').textContent=`${Math.floor(m/1440)} يوم، ${Math.floor(m/60)%24} ساعة، ${m%60} دقيقة`}
+tick();setInterval(tick,1000);
+addEventListener('hashchange',route);route();
+function say(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='it-IT';u.rate=.8;u.onerror=fail;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){fail()}}
+function fail(e){if(e&&(e.error==='interrupted'||e.error==='canceled'))return;$('msg').textContent='الصوت لا يعمل هنا. افتح الصفحة في Chrome أو Safari.'}
+const Q=[["Buongiorno","صباح الخير",["إلى اللقاء","كيف حالك؟"]],["Arrivederci","إلى اللقاء",["مرحبًا","شكرًا"]],["Come stai?","كيف حالك؟",["ما اسمك؟","أين أنت؟"]],["Grazie","شكرًا",["عفوًا","نعم"]],["Buonasera","مساء الخير",["صباح الخير","تصبح على خير"]]];
+let i=0,score=0;
+function show(){const[it,good,bad]=Q[i];$('q').textContent=`ما معنى «${it}»؟`;$('res').textContent='';$('next').hidden=true;$('opts').innerHTML='';
+[good,...bad].sort(()=>Math.random()-.5).forEach(o=>{const b=document.createElement('button');b.textContent=o;b.onclick=()=>{[...$('opts').children].forEach(c=>{c.disabled=true;if(c.textContent===good)c.className='ok'});if(o===good){score++;$('res').textContent='صحيح، Bravo!'}else{b.className='no';$('res').textContent='إجابة خاطئة، الصحيحة باللون الأخضر.'}$('next').hidden=false;$('next').textContent=i<Q.length-1?'السؤال التالي':'اعرض النتيجة'};$('opts').append(b)})}
+$('next').onclick=()=>{if(++i<Q.length)return show();if(i===Q.length){$('q').textContent=`حصلت على ${score} من ${Q.length}`;$('opts').innerHTML='';$('res').textContent='';$('next').textContent='أعد المحاولة';return}i=0;score=0;show()};
+show();
+const U=[[[["il padre", "الأب"], ["la madre", "الأم"], ["il fratello", "الأخ"], ["la sorella", "الأخت"], ["il nonno", "الجد"], ["la nonna", "الجدة"], ["il figlio", "الابن"], ["la figlia", "الابنة"], ["lo zio", "العم أو الخال"], ["la zia", "العمة أو الخالة"], ["il cugino", "ابن العم"], ["il marito", "الزوج"], ["la moglie", "الزوجة"], ["i genitori", "الوالدان"], ["il bambino", "الطفل"]], [["Mia", "___ madre si chiama Sara."], ["miei", "I ___ fratelli sono alti."], ["giocavo", "Da piccolo ___ a calcio."]]], [[["l’albero", "الشجرة"], ["il mare", "البحر"], ["l’aria", "الهواء"], ["l’acqua", "الماء"], ["i rifiuti", "النفايات"], ["l’inquinamento", "التلوث"], ["la natura", "الطبيعة"], ["il fiume", "النهر"], ["la foresta", "الغابة"], ["la montagna", "الجبل"], ["la terra", "الأرض"], ["il sole", "الشمس"], ["la pioggia", "المطر"], ["il riciclaggio", "إعادة التدوير"], ["l’energia", "الطاقة"]], [["proteggere", "Bisogna ___ la natura."], ["Non buttare", "___ i rifiuti per terra! (tu)"], ["lentamente", "lento → ___"]]], [[["il pane", "الخبز"], ["il formaggio", "الجبن"], ["il pomodoro", "الطماطم"], ["il latte", "الحليب"], ["il pesce", "السمك"], ["la carne", "اللحم"], ["la pasta", "العجائن"], ["il riso", "الأرز"], ["l’uovo", "البيضة"], ["lo zucchero", "السكر"], ["il sale", "الملح"], ["l’olio", "الزيت"], ["la frutta", "الفواكه"], ["la verdura", "الخضر"], ["il dolce", "الحلوى"]], [["Vorrei", "___ un caffè, per favore."], ["vogliono", "Ci ___ due uova."], ["Ne", "Mele? ___ mangio due."]]], [[["la camicia", "القميص"], ["il vestito", "اللباس"], ["le scarpe", "الحذاء"], ["la gonna", "التنورة"], ["il cappotto", "المعطف"], ["i pantaloni", "السروال"], ["la giacca", "السترة"], ["la maglietta", "القميص القصير"], ["la borsa", "الحقيبة"], ["il cappello", "القبعة"], ["la cintura", "الحزام"], ["la cravatta", "ربطة العنق"], ["i calzini", "الجوارب"], ["la sciarpa", "الوشاح"], ["la sfilata", "عرض الأزياء"]], [["Queste", "___ scarpe sono belle."], ["Quel", "___ vestito è nuovo."], ["di", "Marco è più alto ___ Luca."]]], [[["il giornale", "الجريدة"], ["la televisione", "التلفاز"], ["la radio", "الراديو"], ["il telefono", "الهاتف"], ["la notizia", "الخبر"], ["la rete", "الشبكة"], ["la rivista", "المجلة"], ["il computer", "الحاسوب"], ["il sito", "الموقع"], ["il giornalista", "الصحفي"], ["il programma", "البرنامج"], ["la pubblicità", "الإشهار"], ["lo schermo", "الشاشة"], ["il messaggio", "الرسالة"], ["l’intervista", "المقابلة"]], [["Lo", "Il giornale? ___ leggo."], ["Le", "Le notizie? ___ ascolto."], ["La", "La radio? ___ accendo."]]], [[["il calcio", "كرة القدم"], ["il nuoto", "السباحة"], ["la corsa", "الجري"], ["la palestra", "قاعة الرياضة"], ["la squadra", "الفريق"], ["la partita", "المباراة"], ["il giocatore", "اللاعب"], ["l’allenatore", "المدرب"], ["lo stadio", "الملعب"], ["il pallone", "الكرة"], ["la gara", "المسابقة"], ["la vittoria", "الفوز"], ["la sconfitta", "الخسارة"], ["il tifoso", "المناصر"], ["l’allenamento", "التدريب"]], [["Gli", "Marco? ___ telefono."], ["Le", "Maria? ___ scrivo."], ["piace", "Mi ___ il nuoto."]]], [[["la testa", "الرأس"], ["la mano", "اليد"], ["il braccio", "الذراع"], ["il medico", "الطبيب"], ["la medicina", "الدواء"], ["la febbre", "الحمى"], ["l’ospedale", "المستشفى"], ["la farmacia", "الصيدلية"], ["il dente", "السن"], ["lo stomaco", "المعدة"], ["il piede", "القدم"], ["la gamba", "الساق"], ["il raffreddore", "الزكام"], ["la tosse", "السعال"], ["il dolore", "الألم"]], [["braccia", "il braccio → le ___"], ["Alzati", "___ presto! (tu)"], ["testa", "Ho mal di ___."]]]];
+U.forEach(([W,ex],k)=>{const n=k+1;W.forEach(([w,m])=>{const b=document.createElement('button');b.innerHTML=`<b>${w}</b> = <span dir="rtl">${m}</span>`;b.onclick=()=>say(w);$('w'+n).append(b)});exercise('a'+n,W,g=>`كيف نقول «${g[1]}» بالإيطالية؟`);exercise('b'+n,ex,g=>`أكمل: <bdi dir="ltr">${g[1]}</bdi>`)});
+exercise('exG',[['sono','Io ___ algerino.'],['ho','Io ___ un libro.'],['siamo','Noi ___ amici.'],['hanno','Loro ___ una casa.']],g=>`أكمل: <bdi dir="ltr">${g[1]}</bdi>`);
+const DAYS=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const WK=[['الفلسفة','الإنجليزية','الإيطالية'],['اللغة العربية','الفرنسية','التاريخ والجغرافيا'],['الفلسفة','الرياضيات','الإنجليزية'],['اللغة العربية','الإيطالية','العلوم الإسلامية'],['الفرنسية','التاريخ والجغرافيا','الأمازيغية (إن كنت تدرسها) أو مراجعة'],['مراجعة أخطاء الأسبوع','موضوع بكالوريا في مادة واحدة','راحة'],['الفلسفة','اللغة العربية','الإيطالية']];
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const day=()=>iso(new Date());
+let T=load('tasks',[]),S=load('sessions',[]);
+const SUB=['الإيطالية','اللغة العربية','الفلسفة','الفرنسية','الإنجليزية','التاريخ والجغرافيا','الرياضيات','العلوم الإسلامية','الأمازيغية','عام'];
+['ts','fs'].forEach(i=>SUB.forEach(x=>$(i).add(new Option(x))));
+const el=(tag,text,box,cls)=>{const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;box.append(e);return e};
+const meter=(box,label,v,max)=>{el('div',`${label}: ${v} / ${max}`,box);const p=el('progress','',box);p.max=max||1;p.value=v};
+const mins=d=>S.filter(x=>x.d===d).reduce((a,x)=>a+x.m,0);
+function render(){const t=day(),mine=T.filter(x=>x.d===t||(!x.done&&x.d<t));
+$('goals').innerHTML='';meter($('goals'),'مهام اليوم',T.filter(x=>x.done===t).length,3);meter($('goals'),'دقائق التركيز',mins(t),90);
+const L=$('list');L.innerHTML='';if(!mine.length)el('p','لا توجد مهام بعد. أضف واحدة أو اضغط «اقترح».',L);
+mine.forEach(x=>{const r=el('div','',L,'card task'),c=el('input','',r);c.type='checkbox';c.checked=!!x.done;c.onchange=()=>{x.done=c.checked?day():'';update()};
+el('span',`${x.t} · ${x.s} · ${x.m} د${x.d<t?' (متأخرة)':''}`,r);el('button','✕',r).onclick=()=>{T.splice(T.indexOf(x),1);update()}});
+const days=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);return d}),week=days.map(d=>mins(iso(d)));
+$('sum').innerHTML='';el('h2',`${week.reduce((a,b)=>a+b,0)} دقيقة تركيز في 7 أيام`,$('sum'));el('p',`${T.filter(x=>x.done>=iso(days[0])).length} مهام منجزة`,$('sum'));
+$('bars').innerHTML='';days.forEach((d,i)=>meter($('bars'),DAYS[d.getDay()],week[i],Math.max(90,...week)))}
+function update(){save('tasks',T);render()}
+function addTask(t,s,m){T.push({t,s,m,d:day(),done:''});update()}
+$('add').onclick=()=>{const v=$('tn').value.trim();if(v){addTask(v,$('ts').value,+$('tm').value);$('tn').value=''}};
+$('sug').onclick=()=>WK[new Date().getDay()].forEach(m=>{if(!T.some(x=>x.d===day()&&x.s===m))addTask('مراجعة وتمارين',m,m==='راحة'?0:50)});
+function phase(){const a=Date.parse($('start').value),b=Date.parse('2027-06-13'),n=Date.parse(day()),r=(n-a)/(b-a);
+$('phase').textContent=(n<a?'لم تبدأ الخطة بعد':r<.5?'مرحلة الفهم والتلخيص':r<.8?'مرحلة الحفظ والتمارين':'مرحلة مواضيع البكالوريا')+` · بقي ${Math.max(0,Math.ceil((b-n)/864e5))} يوما تقريبا`}
+$('start').value=load('start',day());$('start').onchange=()=>{save('start',$('start').value);phase()};phase();
+$('note').value=load('note-'+day(),'');$('note').oninput=()=>save('note-'+day(),$('note').value);
+$('week').innerHTML=WK.map((w,n)=>`<div class="card"><b>${DAYS[n]}</b><br>${w.join(' ، ')}</div>`).join('');
+const tabs=[...document.querySelectorAll('.tabs button')];
+function tab(n){tabs.forEach(b=>{b.classList.toggle('on',b.dataset.t===n);$('t-'+b.dataset.t).hidden=b.dataset.t!==n})}
+tabs.forEach(b=>b.onclick=()=>tab(b.dataset.t));tab('day');
+let F=load('focus',{dur:25,left:1500,end:0,rest:false}),tm=null;
+function draw(){const l=F.end?Math.max(0,Math.ceil((F.end-Date.now())/1000)):F.left;
+$('clock').textContent=`${String(l/60|0).padStart(2,'0')}:${String(l%60).padStart(2,'0')}`;$('go').textContent=F.end?'⏸ توقف':'▶ ابدأ';
+if(F.end&&!l){if(!F.rest){S.push({d:iso(new Date(F.end)),m:F.dur,s:$('fs').value});save('sessions',S);render()}set(F.dur,false)}}
+function set(min,rest){F={dur:rest?F.dur:min,left:min*60,end:0,rest};save('focus',F);clearInterval(tm);draw()}
+function run(){clearInterval(tm);tm=setInterval(draw,500);draw()}
+$('go').onclick=()=>{if(F.end){F.left=Math.max(0,Math.ceil((F.end-Date.now())/1000));F.end=0;clearInterval(tm)}else F.end=Date.now()+F.left*1000;save('focus',F);F.end?run():draw()};
+$('rst').onclick=()=>set(F.dur,false);$('brk').onclick=()=>set(5,true);
+[15,25,45,50].forEach(m=>el('button',m+' د',$('durs')).onclick=()=>set(m,false));
+render();F.end?run():draw();
+for(const box of document.querySelectorAll('.yrs'))for(let y=2026;y>=2010;y--){const a=document.createElement('a');a.className='card yr';a.href=`https://eddirasa.com/ens-sec/3as/bac-solutions/bac-${y}/foreign-languages/`;a.target='_blank';a.rel='noopener';a.textContent=y;box.append(a)}
+const P={'#italia-1':0,'#plan':'M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5','#bac':'M12 21a8 8 0 100-16 8 8 0 000 16zM12 9v4l3 2M9 2h6','#sujets':'M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7','#abc':'M4 19L9 5l5 14M6 14h6M16 9h4v10M20 14h-3a2.5 2.5 0 000 5h3','#num':'M9 4L7 20M17 4l-2 16M4 9h16M3 15h16','#pron':'M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 010 6M19 6a8 8 0 010 12','#gram':'M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14','#greet':'M4 5h16v11H10l-5 4v-4H4z','#par':'M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3','#bacu':'M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6'};
+const AB={italian:'IT',ar:'ع',ph:'φ',fr:'FR',en:'EN',hg:'تج',ma:'∑',is:'إس',tz:'ⵣ'};
+document.querySelectorAll('.tile').forEach(a=>{const h=a.getAttribute('href'),i=a.firstElementChild;let m;
+if(h==='#italia-1'){i.className='ic';i.innerHTML='<span class="it-flag"></span>';return}
+i.className='ic';i.removeAttribute('style');
+if(P[h])i.innerHTML=`<svg viewBox="0 0 24 24"><path d="${P[h]}"/></svg>`;
+else if(m=h.match(/^#[up](\d)$/))i.textContent='0'+m[1];
+else if(m=h.match(/^#s-(.+)$/))i.textContent=AB[m[1]]});
+const C=['#1d4ed8','#0f766e','#b91c1c','#7e22ce','#c2410c','#15803d','#be185d','#0369a1','#854d0e'];
+document.querySelectorAll('.tiles').forEach(g=>g.querySelectorAll('.tile').forEach((a,n)=>{const c=C[n%C.length];a.style.borderColor=c;a.style.background=c;a.style.color='#fff';const i=a.firstElementChild;i.style.background='#fff';i.style.color=c}));
+</script>
+</body>
+</html>
